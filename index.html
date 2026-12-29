@@ -1,0 +1,975 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Daily Grind Cafe + Kitchen | Gaborone</title>
+
+    <meta name="description" content="Discover The Daily Grind Cafe + Kitchen in Gaborone. Enjoy great coffee, fresh food and memorable moments.">
+    <meta name="theme-color" content="#F8F5F0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#" class="logo" aria-label="The Daily Grind home">
+                THE DAILY GRIND
+                <span>CAFE + KITCHEN</span>
+            </a>
+
+            <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Visit Us</a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    COFFEE · KITCHEN · COMMUNITY
+                </p>
+
+                <h1>
+                    Good mornings.<br>
+                    Great coffee.<br>
+                    Better moments.
+                </h1>
+
+                <p class="hero-description">
+                    Your everyday destination for great coffee,
+                    delicious food and memorable moments.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="primary-button">
+                        Explore Our Menu
+                    </a>
+
+                    <a href="#contact" class="secondary-button">
+                        Find Us
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85"
+                    alt="Coffee being prepared in a cafe"
+                    fetchpriority="high">
+            </div>
+
+        </section>
+
+
+        <!-- OUR STORY -->
+        <section class="story reveal" id="story">
+
+            <div class="story-image">
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
+                    alt="Warm and welcoming cafe interior"
+                    loading="lazy"
+                    decoding="async">
+            </div>
+
+            <div class="story-content">
+
+                <p class="section-subtitle">A PLACE TO CONNECT</p>
+
+                <h2>More than just<br>your daily coffee.</h2>
+
+                <p>
+                    Every great day deserves a great beginning.
+                    The Daily Grind is a place to slow down, enjoy
+                    good food, share conversations and make
+                    everyday moments memorable.
+                </p>
+
+                <p>
+                    Whether you're stopping by for your morning
+                    coffee, meeting friends or enjoying a meal,
+                    there's always room for you.
+                </p>
+
+                <a href="#contact" class="primary-button">
+                    Come Visit Us
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREMIUM INTERACTIVE MENU -->
+        <section class="premium-menu" id="menu">
+
+            <div class="premium-menu-header reveal">
+
+                <p class="section-subtitle">MADE WITH PASSION</p>
+
+                <h2>
+                    A little something<br>
+                    for every moment.
+                </h2>
+
+                <p>
+                    At The Daily Grind, we look to inspire you
+                    through the food we create. Our seasonal menu
+                    celebrates fresh ingredients, thoughtful
+                    preparation and flavours worth coming back for.
+                </p>
+
+                <span class="menu-service-note">SERVED ALL DAY</span>
+
+            </div>
+
+
+            <!-- MENU TABS -->
+            <div class="menu-tabs"
+                role="tablist"
+                aria-label="Menu categories">
+
+                <button class="menu-tab active"
+                    id="tab-breakfast"
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="panel-breakfast"
+                    data-menu-tab="breakfast"
+                    tabindex="0">
+
+                    Breakfast
+                    <span>01</span>
+
+                </button>
+
+                <button class="menu-tab"
+                    id="tab-lunch"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="panel-lunch"
+                    data-menu-tab="lunch"
+                    tabindex="-1">
+
+                    Lunch
+                    <span>02</span>
+
+                </button>
+
+                <button class="menu-tab"
+                    id="tab-drinks"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="panel-drinks"
+                    data-menu-tab="drinks"
+                    tabindex="-1">
+
+                    Drinks
+                    <span>03</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- BREAKFAST PANEL -->
+            <div class="menu-panel active"
+                id="panel-breakfast"
+                role="tabpanel"
+                aria-labelledby="tab-breakfast"
+                data-menu-panel="breakfast"
+                tabindex="0">
+
+                <div class="menu-panel-heading">
+                    <span>01 / THE MORNING TABLE</span>
+                    <h3>Breakfast</h3>
+                    <p>A beautiful beginning to your day.</p>
+                </div>
+
+                <!-- BREAKFAST IMAGE -->
+                <div class="menu-feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1600&q=85"
+                        alt="Breakfast toast and fresh morning food"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="menu-category-grid">
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>01</span>
+                            <h4>Bowls</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                House Baked Toasted Coconut Granola
+                                <span class="veg-label">V</span>
+                            </h5>
+                            <p>
+                                With seasonal fruit, passionfruit yoghurt
+                                and berry coulis.
+                            </p>
+                            <small class="menu-note">Contains nuts</small>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                Seasonal Fruit
+                                <span class="veg-label">V</span>
+                            </h5>
+                            <p>
+                                With double-thick yoghurt, lemon-roasted
+                                almonds, toasted coconut and honey.
+                            </p>
+                            <small class="menu-note">Contains nuts</small>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>02</span>
+                            <h4>Toast</h4>
+                        </div>
+
+                        <p class="menu-category-description">
+                            Served on your choice of white, rye or
+                            wholewheat. Available single or double.
+                        </p>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                Smashed Avo
+                                <span class="veg-label">V</span>
+                            </h5>
+                            <p>
+                                Beetroot hummus, blistered cherry tomatoes,
+                                pickled fennel, crumbled feta, baby spinach
+                                and aged balsamic syrup.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                O.G. Free Range Egg Omelette
+                                <span class="veg-label">V</span>
+                            </h5>
+                            <p>
+                                Roast cherry tomato, sautéed mushrooms
+                                and baby spinach.
+                            </p>
+                            <small class="menu-note">
+                                Add bacon or vintage cheddar.
+                            </small>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>03</span>
+                            <h4>Specialities</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Breakfast Bun</h5>
+                            <p>
+                                Double bacon, fried egg, vintage cheddar,
+                                roast tomato and house-made hollandaise.
+                            </p>
+                            <small class="menu-note">
+                                Add beef patty.
+                            </small>
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LUNCH PANEL -->
+            <div class="menu-panel"
+                id="panel-lunch"
+                role="tabpanel"
+                aria-labelledby="tab-lunch"
+                data-menu-panel="lunch"
+                tabindex="0"
+                hidden>
+
+                <div class="menu-panel-heading">
+                    <span>02 / THE AFTERNOON TABLE</span>
+                    <h3>Lunch</h3>
+                    <p>Fresh flavours. Generous plates. Good company.</p>
+                </div>
+
+                <!-- LUNCH IMAGE -->
+                <div class="menu-feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1600&q=85"
+                        alt="Freshly prepared cafe lunch"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="menu-category-grid">
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>01</span>
+                            <h4>Mains</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Grilled Botswana Beef Ribeye</h5>
+                            <p>
+                                250g, served with wilted spinach, fries
+                                and café de paris butter.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Chargrilled Chicken Breast</h5>
+                            <p>
+                                Sautéed broccoli, feta, avo,
+                                basil pesto and sesame seeds.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                TDG House Garden Salad
+                                <span class="veg-label">V</span>
+                            </h5>
+                            <p>
+                                Garden greens, cherry tomatoes, cucumber,
+                                carrot ribbons, pickled red onion
+                                and shaved parmesan.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Seasonal Chicken Salad</h5>
+                            <p>
+                                Mixed greens, capsicum, soft feta,
+                                cherry tomatoes, red onion, strawberries
+                                and TDG house dressing.
+                            </p>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>02</span>
+                            <h4>Buns + Bread</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>TDG Cheese Burger</h5>
+                            <p>
+                                TDG burger mayo, shredded lettuce,
+                                tomato, Spanish onion, pickles
+                                and vintage cheddar.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Buttermilk Fried Chicken Burger</h5>
+                            <p>
+                                Shredded lettuce, tomato,
+                                pickled red onion and Caesar dressing.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                Beyond Meat Cheese Burger
+                                <span class="veg-label">V</span>
+                            </h5>
+                            <p>
+                                Beyond Meat burger patty, cheddar,
+                                iceberg lettuce, sliced tomato,
+                                pickles, mayo, ketchup and mustard.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Buttermilk Fried Chicken Wrap</h5>
+                            <p>
+                                Shredded cos lettuce, tomato,
+                                Spanish onion and garlic aioli.
+                            </p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Grilled Chicken Prego Roll</h5>
+                            <p>
+                                House-made prego sauce, sliced tomato,
+                                grilled free-range chicken
+                                and Spanish onion.
+                            </p>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>03</span>
+                            <h4>Toasted</h4>
+                        </div>
+
+                        <p class="menu-category-description">
+                            All sandwiches served with your choice
+                            of house salad or fries.
+                        </p>
+
+                        <article class="premium-menu-item">
+                            <h5>Free-Range Chicken Mayo</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                Vintage Cheddar + Tomato
+                                <span class="veg-label">V</span>
+                            </h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                Sliced Tomato, Mozzarella + Basil
+                                <span class="veg-label">V</span>
+                            </h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>
+                                Shredded BBQ Chicken, Mozzarella,
+                                Basil + Pickled Onion
+                            </h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Smoked Streaky Bacon + Egg</h5>
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DRINKS PANEL -->
+            <div class="menu-panel"
+                id="panel-drinks"
+                role="tabpanel"
+                aria-labelledby="tab-drinks"
+                data-menu-panel="drinks"
+                tabindex="0"
+                hidden>
+
+                <div class="menu-panel-heading">
+                    <span>03 / THE DAILY POUR</span>
+                    <h3>Drinks</h3>
+                    <p>Something refreshing, comforting or beautifully brewed.</p>
+                </div>
+
+                <!-- DRINKS IMAGE -->
+                <div class="menu-feature-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=85"
+                        alt="Freshly prepared coffee"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="menu-category-grid">
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>01</span>
+                            <h4>Soft Drinks</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Assorted Soft Drinks</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Mineral Water</h5>
+                            <p>Still or sparkling.</p>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>02</span>
+                            <h4>Speciality Drinks</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Just Ginger Gemere</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>TDG Ginger Kick</h5>
+                            <p>Ask your waitron.</p>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Iced Tea</h5>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>03</span>
+                            <h4>Fresh Pressed</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Pineapple Juice</h5>
+                            <small class="menu-note">
+                                Add a fresh ginger shot.
+                            </small>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>04</span>
+                            <h4>Coffee + Lattes</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Espresso</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Macchiato</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Americano</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Cortado</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Flat White</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Cappuccino</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Rooibos Cappuccino</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Piccolo Latte</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Latte</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Iced Latte</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Hazelnut Latte</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Vanilla Latte</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Caramel Latte</h5>
+                        </article>
+
+                    </div>
+
+
+                    <div class="menu-category-block">
+
+                        <div class="menu-category-heading">
+                            <span>05</span>
+                            <h4>More to Enjoy</h4>
+                        </div>
+
+                        <article class="premium-menu-item">
+                            <h5>Chocolate Mocha</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Hot Chocolate</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Coconut Chai Latte</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>English Breakfast Tea</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Rooibos Tea</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Earl Grey Tea</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Chai Tea</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Chamomile Tea</h5>
+                        </article>
+
+                        <article class="premium-menu-item">
+                            <h5>Green Tea</h5>
+                        </article>
+
+                        <p class="menu-category-description">
+                            Make it dirty — add espresso to your drink.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MENU FOOTER -->
+            <div class="premium-menu-footer">
+
+                <p>GOOD FOOD. GREAT COFFEE. ALWAYS.</p>
+
+                <a href="#contact" class="primary-button">
+                    Plan Your Visit
+                </a>
+
+            </div>
+
+        </section>
+
+        
+<!-- GALLERY -->
+<section class="gallery-section reveal" id="gallery">
+
+    <div class="gallery-heading">
+        <p class="section-subtitle">THE EXPERIENCE</p>
+        <h2>A taste of The Daily Grind.</h2>
+        <p>
+            From the first morning coffee to a table full of good food,
+            there's always something worth enjoying.
+        </p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <!-- FEATURED IMAGE -->
+        <div class="gallery-item gallery-large">
+            <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=90"
+                alt="Freshly brewed coffee and cafe atmosphere"
+                loading="lazy"
+                decoding="async">
+            <div class="gallery-caption">
+                <span>01 / THE DAILY POUR</span>
+                <h3>Made for your mornings.</h3>
+            </div>
+        </div>
+
+        <!-- BREAKFAST -->
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1000&q=90"
+                alt="Freshly prepared breakfast with fruit and pastries"
+                loading="lazy"
+                decoding="async">
+            <div class="gallery-caption">
+                <span>02 / THE MORNING TABLE</span>
+                <h3>Start beautifully.</h3>
+            </div>
+        </div>
+
+        <!-- CAFE INTERIOR -->
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=90"
+                alt="Welcoming modern cafe interior"
+                loading="lazy"
+                decoding="async">
+            <div class="gallery-caption">
+                <span>03 / THE SPACE</span>
+                <h3>Stay a little longer.</h3>
+            </div>
+        </div>
+
+        <!-- FOOD -->
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=90"
+                alt="Fresh colourful lunch bowl"
+                loading="lazy"
+                decoding="async">
+            <div class="gallery-caption">
+                <span>04 / FRESH FLAVOURS</span>
+                <h3>Good food, always.</h3>
+            </div>
+        </div>
+
+        <!-- COFFEE -->
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=90"
+                alt="Barista style coffee served in a ceramic cup"
+                loading="lazy"
+                decoding="async">
+            <div class="gallery-caption">
+                <span>05 / COFFEE CULTURE</span>
+                <h3>Your everyday favourite.</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="gallery-bottom">
+        <p>GOOD FOOD. GREAT COFFEE. BETTER MOMENTS.</p>
+        <a href="#contact" class="primary-button">Experience The Daily Grind</a>
+    </div>
+
+</section>
+
+
+
+        <!-- CONTACT -->
+        <section class="contact-section reveal" id="contact">
+
+            <div class="contact-heading">
+                <p class="section-subtitle">WE'D LOVE TO SEE YOU</p>
+                <h2>Come find your place.</h2>
+                <p>
+                    Whether it's your first visit or your usual stop,
+                    we'd love to welcome you.
+                </p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-details">
+
+                    <div class="contact-item">
+                        <h3>VISIT US</h3>
+                        <p>
+                            Plot 133 Independence Avenue,<br>
+                            Gaborone, Botswana
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>GIVE US A CALL</h3>
+                        <p>
+                            <a href="tel:+26774550802">
+                                +267 74 550 802
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>EMAIL US</h3>
+                        <p>
+                            <a href="mailto:thedailygrindbw@gmail.com">
+                                thedailygrindbw@gmail.com
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>OPENING HOURS</h3>
+                        <p>Monday – Friday: 07:00 – 16:00</p>
+                        <p>Saturday: 08:30 – 13:00</p>
+                        <p>Sunday: Closed</p>
+                        <p><small>Hours to be confirmed.</small></p>
+                    </div>
+
+                    <a href="https://wa.me/26774550802"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="primary-button">
+                        Chat With Us on WhatsApp
+                    </a>
+
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps?q=Plot%20133%20Independence%20Avenue%2C%20Gaborone%2C%20Botswana&output=embed"
+                        title="Map showing the proposed Daily Grind location"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#" class="footer-logo">
+                    THE DAILY GRIND
+                    <span>CAFE + KITCHEN</span>
+                </a>
+
+                <p>
+                    Good mornings. Great coffee.
+                    Better moments.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>EXPLORE</h3>
+
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>FOLLOW US</h3>
+
+                <a href="https://www.facebook.com/TheDailyGrindBW/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Facebook
+                </a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>Plot 133 Independence Avenue</p>
+                <p>Gaborone, Botswana</p>
+                <p>+267 74 550 802</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="copyright-year">2026</span>
+                The Daily Grind Cafe + Kitchen. All rights reserved.
+            </p>
+
+            <p>Website concept created independently.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
